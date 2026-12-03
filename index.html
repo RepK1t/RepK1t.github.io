@@ -961,7 +961,7 @@ const SHEETS={
   <li><b>Add to your home screen</b> from your browser's share or menu button to open RepKit like an app.</li>
   <li>Numbers are estimates for everyday training, not medical advice.</li></ul></div>`);
   if(location.hash!=='#guide')history.replaceState(null,'','#guide')},
- contact(){show(head('Contact')+`<p style="font-size:19px">Got an idea for a tool or found a bug? Email <b>hello@repkit.example</b>.</p><p class="note">Placeholder address for this concept site.</p>`)}};
+ contact(){show(head('Contact')+`<p style="font-size:19px">Got an idea for a tool or found a bug? Get in touch on GitHub.</p><div class="row"><a class="btn" href="https://github.com/DannyMutale" target="_blank" rel="noopener">GitHub: DannyMutale<svg><use href="#i-arrow"/></svg></a></div>`)}};
 document.addEventListener('click',e=>{
   const tl=e.target.closest('[data-tool]');if(tl){e.preventDefault();return openTool(tl.dataset.tool)}
   if(e.target.closest('[data-sample]')){const g=T.find(t=>t.id==='gpx-viewer');openTool('gpx-viewer');g.name='Sample run (generated)';g.show(g.parse(sampleGpx()));return}

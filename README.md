@@ -2,7 +2,7 @@
 
 Free fitness tools that run entirely in your browser. No uploads, no sign-up.
 
-**Live site:** https://repk1t.github.io/repk1t/
+**Live site:** https://repk1t.github.io/
 
 ## Tools
 
